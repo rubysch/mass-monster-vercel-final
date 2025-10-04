@@ -1,0 +1,1 @@
+import React from "react"; export function Button({className="", ...props}: React.ButtonHTMLAttributes<HTMLButtonElement> & {className?:string}){ return <button {...props} className={`px-3 py-2 rounded-md border border-slate-300 bg-white ${className}`} /> }
